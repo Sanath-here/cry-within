@@ -21,13 +21,13 @@ import { fadeUpVariants, staggerContainerVariants, motionSafeVariants } from "@/
 const GALLERY_IMAGES = [
   {
     id: 1,
-    src: "/images/gallery/1.jpg",
+    src: "/images/gallery/3.jpg",
     title: "The Abandoned Chapel",
     alt: "Eerie abandoned chapel covered in overgrowth.",
   },
   {
     id: 2,
-    src: "/images/gallery/2.jpg",
+    src: "/images/gallery/4.jpg",
     title: "Descent Into Madness",
     alt: "A dark, endless creepy tunnel.",
   },

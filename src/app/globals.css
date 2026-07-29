@@ -164,8 +164,9 @@ h5,
 h6 {
   font-family: var(--font-cinzel);
   font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: 0.02em;
+  line-height: 0.9;
+  letter-spacing: 0.0em;
+  padding: 10px;
   color: var(--color-text);
 }
 
@@ -174,6 +175,7 @@ p {
   color: var(--color-text-secondary);
   line-height: 1.75;
   letter-spacing: 0.01em;
+  padding: 20px;
 }
 
 img,

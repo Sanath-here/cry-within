@@ -273,8 +273,8 @@ export default function Footer({ className }: FooterProps) {
               )}
               aria-label="Email CRY WITHIN team"
             >
-              <Mail size={14} aria-hidden="true" />
-              contact@crywithin.com
+              <Mail size={24} aria-hidden="true" />
+              sanath.lal2023@gmail.com
             </a>
           </motion.div>
 
@@ -297,7 +297,7 @@ export default function Footer({ className }: FooterProps) {
           {/* Copyright */}
           <p className="font-inter text-xs text-[#6A6A6A] text-center sm:text-left">
             &copy; {currentYear}{" "}
-            <span className="text-[#9A9A9A]">Darkwood Studios</span>. All rights reserved.
+            <span className="text-[#9A9A9A]"> Sanath Lal Shibu Lekha</span>. All rights reserved.
             <br className="sm:hidden" />
             {" "}CRY WITHIN&trade; is a registered trademark.
           </p>
@@ -332,16 +332,6 @@ export default function Footer({ className }: FooterProps) {
               </span>
             ))}
           </nav>
-        </div>
-
-        {/* ── Studio Badge ── */}
-        <div className="pb-6 flex justify-center">
-          <p
-            className="font-cinzel text-[9px] tracking-[0.4em] uppercase text-[rgba(255,255,255,0.08)]"
-            aria-hidden="true"
-          >
-            Crafted with darkness by Darkwood Studios
-          </p>
         </div>
 
       </div>
