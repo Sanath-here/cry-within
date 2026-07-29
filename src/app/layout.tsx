@@ -11,6 +11,7 @@
 
 import type { Metadata, Viewport } from "next";
 import { Cinzel, Cormorant_Garamond, Inter } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import ClientProviders from "./providers";
 
@@ -251,6 +252,9 @@ export default function RootLayout({ children }: RootLayoutProps) {
         <ClientProviders>
           {children}
         </ClientProviders>
+
+        {/* Vercel Web Analytics */}
+        <Analytics />
       </body>
     </html>
   );
