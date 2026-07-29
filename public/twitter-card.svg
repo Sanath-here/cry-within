@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="CRY WITHIN Twitter card">
+  <rect width="1200" height="630" fill="#080808"/>
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#0E0E0E" stroke="#8B0000" stroke-opacity="0.4"/>
+  <circle cx="920" cy="220" r="140" fill="#8B0000" opacity="0.22"/>
+  <path d="M270 460c116-132 265-207 425-207 87 0 176 28 275 90" stroke="#8B0000" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M290 220h220l-70 114h90l-134 222-92-142h72l-86-194Z" fill="#8B0000"/>
+  <text x="290" y="420" fill="#F5F5F5" font-family="Georgia, 'Times New Roman', serif" font-size="54" letter-spacing="4">CRY WITHIN</text>
+  <text x="290" y="474" fill="#9A9A9A" font-family="Arial, sans-serif" font-size="28">The darkness breathes. Are you ready?</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="CRY WITHIN social preview">
+  <rect width="1200" height="630" fill="#080808"/>
+  <rect x="40" y="40" width="1120" height="550" rx="32" fill="#111111" stroke="#8B0000" stroke-opacity="0.4"/>
+  <circle cx="930" cy="200" r="140" fill="#8B0000" opacity="0.26"/>
+  <path d="M250 470c110-120 260-190 400-190 90 0 180 30 270 90" stroke="#8B0000" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M260 180h220l-68 118h86l-132 220-94-142h72l-84-196Z" fill="#8B0000"/>
+  <text x="250" y="430" fill="#F5F5F5" font-family="Georgia, 'Times New Roman', serif" font-size="56" letter-spacing="6">CRY WITHIN</text>
+  <text x="250" y="485" fill="#9A9A9A" font-family="Arial, sans-serif" font-size="28">Survive the Darkness. Face what watches back.</text>
+</svg>
