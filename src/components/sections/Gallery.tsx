@@ -114,8 +114,8 @@ export default function Gallery() {
           className="flex flex-col items-center text-center mb-16 lg:mb-24"
         >
           <motion.div variants={fadeUpVariants} className="flex items-center gap-4 mb-4">
-            <div className="h-px w-12 bg-[#8B0000]" />
-            <span className="font-cinzel text-sm tracking-[0.3em] uppercase text-[#8B0000] font-bold">
+            <div className="h- w-12 bg-[#8B0000]" />
+            <span className="font-cinzel text-sm tracking-[0.5em] uppercase text-[#8B0000] font-bold">
               Captured Nightmares
             </span>
             <div className="h-px w-12 bg-[#8B0000]" />
@@ -134,13 +134,13 @@ export default function Gallery() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-5%" }}
-          className="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6"
+          className="columns-1 sm:columns-2 lg:columns-3 gap-10 space-y-10"
         >
           {GALLERY_IMAGES.map((img, index) => (
             <motion.div 
               key={img.id} 
               variants={fadeUpVariants}
-              className="break-inside-avoid relative overflow-hidden rounded-[1.35rem] border border-white/[0.06] bg-[#111111] shadow-[0_16px_38px_rgba(0,0,0,0.54)] transition-[transform,box-shadow,border-color] duration-500 group cursor-pointer hover:-translate-y-1 hover:border-[#8B0000]/35 hover:shadow-[0_24px_60px_rgba(0,0,0,0.7)]"
+              className="break-inside-avoid mb-10 relative overflow-hidden rounded-[1.35rem] border border-white/[0.06] bg-[#111111] shadow-[0_16px_38px_rgba(0,0,0,0.54)] transition-[transform,box-shadow,border-color] duration-500 group cursor-pointer hover:-translate-y-1 hover:border-[#8B0000]/35 hover:shadow-[0_24px_60px_rgba(0,0,0,0.7)]"
               onClick={() => setLightboxIndex(index)}
               role="button"
               tabIndex={0}
